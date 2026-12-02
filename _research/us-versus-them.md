@@ -11,6 +11,9 @@
 #   link        : article URL (DOI) -> "Link" button (every published paper)
 #   pdf         : a PDF you upload to files/papers/ (e.g. "/files/papers/my-paper.pdf"),
 #                 or a full URL -> "PDF" button (optional)
+#   request_draft : true shows a "Request draft" button instead of "PDF": it opens an email
+#                 to you with the paper title as subject (for drafts you share only on request;
+#                 do not upload those PDFs: this repository is public)
 #   replication : replication data/code URL (e.g., Dataverse, OSF) -> "Replication Data" button (optional)
 #   open_access : true shows an "Open access" tag
 #   Fields left blank simply don't show.

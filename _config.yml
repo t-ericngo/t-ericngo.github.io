@@ -209,7 +209,7 @@ kramdown:
 # CV shown on the CV page. To update your CV, replace files/NgoEric_CV.pdf
 # with the new PDF (same file name) and change cv_updated.
 cv_pdf                   : "/files/NgoEric_CV.pdf"
-cv_updated               : "October 2026"
+cv_updated               : "November 2026"
 
 
 # These settings control the types of collections used by the template

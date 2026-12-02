@@ -35,6 +35,7 @@ venue: ""              # journal (published papers)
 year:                  # year (published papers)
 link: ""               # DOI/article URL         -> "Link" button (every published paper)
 pdf: ""                # "/files/papers/x.pdf"   -> "PDF" button (optional)
+request_draft: false   # true -> "Request draft" button (email link) instead of a PDF
 replication: ""        # Dataverse/OSF URL       -> "Replication Data" button (optional)
 open_access: false     # true -> "Open access" tag
 ---
@@ -42,9 +43,12 @@ Abstract text…         # -> "Abstract" button (every paper)
 ```
 
 Every paper uses the same buttons, always in the same order: **Abstract, Link,
-PDF, Replication Data**. A button appears only when its field is filled in. To add
-a PDF, upload it to `files/papers/` (Add file → Upload files on GitHub) and set
-`pdf:` to its path. When a paper is accepted, change `status` to `published` and
+PDF (or Request draft), Replication Data**. A button appears only when its field
+is filled in. To add a PDF, upload it to `files/papers/` (Add file → Upload files
+on GitHub) and set `pdf:` to its path. For a draft you only share on request, leave
+`pdf:` empty and set `request_draft: true`: visitors get a button that emails you,
+and the PDF stays off the site (anything in this repository is public, even if no
+page links to it). When a paper is accepted, change `status` to `published` and
 fill in `venue`, `year`, and `link`.
 
 **Add a talk.** Add `_talks/YYYY-MM-DD-short-name.md` with `title`, `type`, `venue`,
