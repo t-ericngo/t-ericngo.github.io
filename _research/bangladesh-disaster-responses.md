@@ -1,7 +1,7 @@
 ---
 title: "Political Crises, Electoral Violence, and Government Disaster Responses in Bangladesh"
 status: working
-order: 6
+order: 7
 authors:
   - Sara Mitchell
   - Elise Pizzi

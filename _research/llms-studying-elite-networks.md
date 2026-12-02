@@ -3,13 +3,13 @@ title: "Applications of LLMs in Studying Elite Networks"
 status: working
 order: 4
 authors:
-  - Kirill Solosev
+  - Kirill Solovev
   - Franziska Keller
   - Yuequan Guo
   - Anh-Tu Ngo
   - Naim Bro
   - Seraphine Maerz
-  - Kiril Melnikov
+  - Kirill Melnikov
   - Qiange Liu
   - Felipe Perilla
   - Claire Fenwick

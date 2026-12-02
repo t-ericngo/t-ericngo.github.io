@@ -16,7 +16,7 @@ type: "Invited talk"
 invited: true
 venue: "Taureau AI"
 location: "Hanoi, Vietnam"
-date: 2027-01-15   # only month and year are shown
+date: 2027-04-15   # only month and year are shown
 paper: ""
 slides: ""
 ---

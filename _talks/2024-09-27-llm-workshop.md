@@ -1,5 +1,5 @@
 ---
-title: "Artificial Intelligence (AI) and LLMs: Innerworkings, Applications and Ethics"
+title: "Artificial Intelligence (AI) and LLMs: Inner Workings, Applications and Ethics"
 type: "Methods workshop"
 venue: "Methodology Workshop Series, Department of Political Science, University of Iowa"
 location: "Iowa City, IA"

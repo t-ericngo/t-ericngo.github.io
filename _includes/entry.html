@@ -13,16 +13,19 @@
     panel_label   label of the toggle button ("Abstract", "Summary")
     link          URL -> "Link" button (new tab)
     pdf           URL or site path (e.g. /files/papers/x.pdf) -> "PDF" button (new tab)
+    request_draft true -> "Request draft" button (email to site.author.email with the
+                  title as subject), shown in the PDF slot when there is no pdf
     replication   URL -> "Replication Data" button (new tab)
     slides        URL or site path -> "Slides" button (new tab; Talks page)
 
-  Buttons always appear in this order: Abstract/Summary, Link, PDF,
-  Replication Data, Slides. A button shows only when its field is filled in.
+  Buttons always appear in this order: Abstract/Summary, Link, PDF (or Request
+  draft), Replication Data, Slides. A button shows only when its field is filled in.
 {% endcomment %}
 {%- assign pubname = site.author.pub_name | default: site.author.name -%}
 {%- assign panel = include.panel | strip -%}
 {%- assign has_link = false -%}{%- if include.link and include.link != "" -%}{%- assign has_link = true -%}{%- endif -%}
 {%- assign has_pdf = false -%}{%- if include.pdf and include.pdf != "" -%}{%- assign has_pdf = true -%}{%- endif -%}
+{%- assign has_request = false -%}{%- if include.request_draft and has_pdf == false and site.author.email -%}{%- assign has_request = true -%}{%- endif -%}
 {%- assign has_replication = false -%}{%- if include.replication and include.replication != "" -%}{%- assign has_replication = true -%}{%- endif -%}
 {%- assign has_slides = false -%}{%- if include.slides and include.slides != "" -%}{%- assign has_slides = true -%}{%- endif -%}
 {%- assign slides_url = include.slides -%}
@@ -45,7 +48,7 @@
   {%- if include.meta and include.meta != "" %}
   <p class="entry__meta">{{ include.meta }}</p>
   {%- endif %}
-  {%- if panel != "" or has_link or has_pdf or has_replication or has_slides or include.tags %}
+  {%- if panel != "" or has_link or has_pdf or has_request or has_replication or has_slides or include.tags %}
   <div class="entry__actions">
     {%- if panel != "" %}
     <button type="button" class="entry-btn" data-toggle-panel aria-expanded="false" aria-controls="{{ include.id }}-panel"><i class="fas fa-align-left" aria-hidden="true"></i> {{ include.panel_label | default: "Abstract" }}</button>
@@ -55,6 +58,10 @@
     {%- endif %}
     {%- if has_pdf %}
     <a class="entry-btn" href="{{ pdf_url }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+    {%- endif %}
+    {%- if has_request %}
+    {%- assign request_subject = "Draft request: " | append: include.title | url_encode | replace: "+", "%20" %}
+    <a class="entry-btn" href="mailto:{{ site.author.email }}?subject={{ request_subject }}" title="Draft available on request: email me for a copy"><i class="fas fa-envelope" aria-hidden="true"></i> Request draft</a>
     {%- endif %}
     {%- if has_replication %}
     <a class="entry-btn" href="{{ include.replication }}" target="_blank" rel="noopener"><i class="fas fa-database" aria-hidden="true"></i> Replication Data</a>

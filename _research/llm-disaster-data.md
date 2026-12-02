@@ -1,7 +1,7 @@
 ---
-title: "LLM-Powered Systems for Data Collection of Political Actors in Natural Disasters"
+title: "Agentic LLM Systems for Data Collection of Political Actors in Natural Disasters"
 status: ongoing
-order: 4
+order: 2
 authors:
   - Sara Mitchell
   - Elise Pizzi

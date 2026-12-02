@@ -1,7 +1,7 @@
 ---
-title: "Local Elites and National Patrons: A LLM-Powered Database of Provincial Elites and Their Connections to Central Cabinet Elite Networks in Vietnam, 2000-2025"
+title: "Local Elites and National Patrons: An LLM-Powered Database of Provincial Elites and Their Connections to Central Cabinet Elite Networks in Vietnam, 2000-2025"
 status: ongoing
-order: 3
+order: 1
 authors:
   - Anh-Tu Ngo
   - My H. Nguyen
